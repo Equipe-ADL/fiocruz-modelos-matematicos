@@ -30,7 +30,9 @@
     font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
     font-size: 20px;
     position: relative;
-    overflow-x: auto;
+    overflow: visible !important;
+    max-height: none !important;
+    height: auto !important;
     word-wrap: break-word;
 }
 

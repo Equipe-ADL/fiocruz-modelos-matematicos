@@ -269,6 +269,19 @@
                                 <div class="accordion accordion-flush aos-init aos-animate" data-aos="fade-up" data-aos-easing="ease-out" data-aos-duration="800" id="accordionExample">
                                     <div class="accordion-item">
                                         <h5 class="accordion-header" id="heading1-item1">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1-item1" aria-expanded="true" aria-controls="collapse1-item1">R²</button>
+                                        </h5>
+                                        <div id="collapse1-item1" class="accordion-collapse collapse" aria-labelledby="heading1-item1" data-bs-parent="">
+                                            <div class="accordion-body">
+
+                                                <p>O resultado dessa métrica varia entre 0 e 1. O valor 1 indica que o modelo explica perfeitamente a variabilidade dos dados, enquanto 0 significa que o modelo não explica nada além da média dos dados. A variabilidade dos dados refere-se a quanto os valores observados se dispersam em torno da média. O R² indica qual proporção dessa variação é explicada pelo modelo. Por exemplo, um valor de R² igual a 0,7 indica que aproximadamente 70% da variação observada nos dados pode ser explicada pelo modelo, enquanto os 30% restantes estão associados a fatores não capturados.<p>
+
+                                                <p>No entanto, valores elevados de R² devem ser interpretados com cautela, pois essa métrica não avalia diretamente o erro das previsões nem a capacidade de generalização.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h5 class="accordion-header" id="heading1-item1">
                                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1-item1" aria-expanded="true" aria-controls="collapse1-item1">Erro Médio Absoluto (MAE)</button>
                                         </h5>
                                         <div id="collapse1-item1" class="accordion-collapse collapse" aria-labelledby="heading1-item1" data-bs-parent="">
